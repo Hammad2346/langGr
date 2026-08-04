@@ -6,7 +6,7 @@ class agentState(TypedDict):
     name:str
     age:int
     result:str
-
+ 
 def happy_first_node(state:agentState)->agentState:
     state["result"]=f"Hi {state['name']}, How is it going!! what a beautiful name. :)"
     return state
